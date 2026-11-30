@@ -1,1 +1,6 @@
-[![MikuBoard](https://raw.githubusercontent.com/jpm-mendez/MikuBoard/main/assets/header.svg?v=10)](https://github.com/jpm-mendez/MikuBoard) [![](https://raw.githubusercontent.com/jpm-mendez/jpm-mendez/main/assets/divider.svg?v=1)](https://github.com/jpm-mendez/jpm-mendez/blob/main/assets/divider.svg) [![FeliVet Insight](https://raw.githubusercontent.com/jpm-mendez/Felivet/main/assets/felinew.svg?v=7)](https://github.com/jpm-mendez/Felivet)
+<div>
+<a href="https://github.com/jpm-mendez/MikuBoard"><img src="https://raw.githubusercontent.com/jpm-mendez/MikuBoard/main/assets/header.svg?v=10" alt="MikuBoard" width="100%" align="left"></a>
+<img src="https://raw.githubusercontent.com/jpm-mendez/jpm-mendez/main/assets/divider.svg?v=6" alt="" width="100%" height="3" align="left">
+<a href="https://github.com/jpm-mendez/Felivet"><img src="https://raw.githubusercontent.com/jpm-mendez/Felivet/main/assets/felinew.svg?v=7" alt="FeliVet Insight" width="100%" align="left"></a>
+<br clear="all">
+</div>
