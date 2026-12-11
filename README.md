@@ -7,7 +7,7 @@
 <img src="./assets/divider.svg?v=7" alt="" width="100%" height="3" align="left">
 <a href="https://github.com/jpm-mendez/Felivet"><img src="https://raw.githubusercontent.com/jpm-mendez/Felivet/main/assets/felinew.svg?v=12" alt="FeliVet Insight — on-device feline skin screening" width="100%" align="left"></a>
 <img src="./assets/divider.svg?v=7" alt="" width="100%" height="3" align="left">
-<a href="https://github.com/jpm-mendez/codex-hermes-router"><img src="./assets/tabs/codex-hermes-banner.svg?v=4" alt="Codex × Hermes — authority-aware local inference offload" width="100%" align="left"></a>
+<a href="https://github.com/jpm-mendez/codex-hermes-router"><img src="./assets/tabs/codex-hermes-static-banner.webp" alt="Codex × Hermes — authority-aware local inference offload" width="100%" align="left"></a>
 <br clear="all">
 </div>
 
