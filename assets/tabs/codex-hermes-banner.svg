@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 990 352" role="img" aria-label="Codex × Hermes">
+  <defs>
+    <style>
+      .cx-word {
+        font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 74px;
+        font-weight: 500;
+        letter-spacing: -1.6px;
+      }
+      .cx-cross {
+        font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 68px;
+        font-weight: 400;
+      }
+    </style>
+
+    <linearGradient id="flash-grad" gradientUnits="userSpaceOnUse" x1="-320" y1="120" x2="-40" y2="232">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#38bdf8" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="70%" stop-color="#38bdf8" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+      <animate attributeName="x1" values="-320;1080;1080" keyTimes="0;0.45;1" calcMode="spline" keySplines="0.4 0 0.2 1;0 0 1 1" dur="3.2s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="-40;1360;1360" keyTimes="0;0.45;1" calcMode="spline" keySplines="0.4 0 0.2 1;0 0 1 1" dur="3.2s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <mask id="flash-mask">
+      <rect width="990" height="352" fill="#000"/>
+      <circle cx="176" cy="176" r="46" fill="none" stroke="#fff" stroke-width="6.5"/>
+      <path d="M155 161 L171 175 L155 189" fill="none" stroke="#fff" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="178" y1="191" x2="198" y2="191" stroke="#fff" stroke-width="6.2" stroke-linecap="round"/>
+      <text x="250" y="201" class="cx-word" fill="#fff">Codex</text>
+      <text x="488" y="199" class="cx-cross" text-anchor="middle" fill="#fff">×</text>
+      <text x="530" y="201" class="cx-word" fill="#fff">Hermes</text>
+    </mask>
+  </defs>
+
+  <rect width="990" height="352" fill="#fefefe"/>
+
+  <g transform="translate(40 0)">
+    <circle cx="176" cy="176" r="46" fill="none" stroke="#111315" stroke-width="6.5"/>
+    <path d="M155 161 L171 175 L155 189" fill="none" stroke="#111315" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="178" y1="191" x2="198" y2="191" stroke="#111315" stroke-width="6.2" stroke-linecap="round"/>
+    <text x="250" y="201" class="cx-word" fill="#111315">Codex</text>
+    <text x="488" y="199" class="cx-cross" text-anchor="middle" fill="#92969c">×</text>
+    <text x="530" y="201" class="cx-word" fill="#111315">Hermes</text>
+
+    <rect x="-100" y="80" width="1100" height="200" fill="url(#flash-grad)" mask="url(#flash-mask)"/>
+  </g>
+</svg>
